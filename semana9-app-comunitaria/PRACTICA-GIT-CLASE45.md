@@ -17,3 +17,7 @@ Practicar ramas, stash, merge fast-forward, merge no-fast-forward y resolución 
 ## Nota temporal
 
 Esta nota todavía no está lista para commit.
+
+## Mensaje de cierre
+
+Desde comunicaciones, la Semana 9 demuestra que documentar y verificar fortalece la confianza comunitaria.
